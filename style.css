@@ -22,6 +22,8 @@
     color: #255A87;
     font: inherit;
     text-decoration: none;
+    font-weight: bold;
+    border: 2px solid black;
 }
 
 .top-nav .home-link {
@@ -29,6 +31,50 @@
     top: 0.75rem;
     left: 1rem;
 }
+
+/*Area for index's heading and the 4 subareas*/
+
+.heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #ffe066;
+}
+
+.info {
+    text-align: left;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #98b3cb;
+}
+
+.upcomingevents {
+    text-align: right;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #ffe066;
+}
+
+.alumni {
+    text-align: left;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #98b3cb;
+}
+
+.contacts {
+    text-align: right;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: #ffe066;
+}
+
+
 
 main {
     padding: 20px;
