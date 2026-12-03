@@ -1,9 +1,55 @@
-main {
-    padding: 20px;
-}
-
 .top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #255A87;
+    box-sizing: border-box;
     border-bottom: 2px solid black;
 }
+
+.top-nav a {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: #F6C915;
+    color: #255A87;
+    font: inherit;
+    text-decoration: none;
+}
+
+.top-nav .home-link {
+    position: absolute;
+    top: 0.75rem;
+    left: 1rem;
+}
+
+main {
+    padding: 20px;
+    padding-top: 4rem;
+}
+
+@media (max-width: 900px) {
+    .top-nav {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .top-nav .home-link {
+        position: static;
+        margin-right: auto;
+    }
+
+    body {
+        padding-top: 6rem;
+    }
+}
+
 
 /*TODO Need to add comments and majority of coloring and stylizing*/
