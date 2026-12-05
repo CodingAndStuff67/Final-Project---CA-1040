@@ -39,7 +39,7 @@
     font-size: 2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    background-color: #ffe066;
+
 }
 
 .info {
@@ -47,7 +47,7 @@
     font-size: 1.2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    background-color: #98b3cb;
+
 }
 
 .upcomingevents {
@@ -55,7 +55,6 @@
     font-size: 1.2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    background-color: #ffe066;
 }
 
 .alumni {
@@ -63,7 +62,6 @@
     font-size: 1.2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    background-color: #98b3cb;
 }
 
 .contacts {
@@ -71,10 +69,9 @@
     font-size: 1.2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
-    background-color: #ffe066;
 }
 
-
+/*Event area. This is the syling to let people sign up for events*/
 
 .event-list {
     display: grid;
@@ -117,11 +114,11 @@
     cursor: pointer;
 }
 
-
+/*Contact area. This uses a lot of similar styling to the cards for the event signup*/
 
 .Contact-Boxes {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
     grid-auto-rows: 1fr;
     gap: 1.25rem;
     margin: 0;
