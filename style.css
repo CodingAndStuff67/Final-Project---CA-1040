@@ -76,6 +76,82 @@
 
 
 
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.event-card {
+    padding: 1.25rem;
+    border: 2px solid #255A87;
+    border-radius: 0.75rem;
+    background-color: #f5f8fb;
+}
+
+.event-card h3 {
+    margin-top: 0;
+    color: #255A87;
+}
+
+.event-signup {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #b8c8d6;
+}
+
+.event-signup button {
+    justify-self: start;
+    margin-top: 0.25rem;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: #255A87;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+
+
+.Contact-Boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    grid-auto-rows: 1fr;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.Contact-Box {
+    height: 100%;
+    box-sizing: border-box;
+    padding: 1.25rem;
+    border: 2px solid #255A87;
+    border-radius: 0.75rem;
+    background-color: #f5f8fb;
+}
+
+.Contact-Box h3 {
+    margin-top: 0;
+    color: #255A87;
+}
+
+.Contact-Box img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+
+
 main {
     padding: 20px;
     padding-top: 4rem;
