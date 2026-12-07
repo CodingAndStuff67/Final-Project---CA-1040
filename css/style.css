@@ -145,6 +145,7 @@
     height: auto;
     border-radius: 0.75rem;
     margin-bottom: 1rem;
+    aspect-ratio: 1 / 1;
 }
 
 
