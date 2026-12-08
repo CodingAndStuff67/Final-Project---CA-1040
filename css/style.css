@@ -45,29 +45,34 @@
 .index-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 0;
+    gap: 2px;
+    background-color: black;
 }
 
 .info {
     text-align: left;
+    background-color: #255A87
 }
 
 .upcomingevents {
     text-align: right;
+    background-color: #F6C915
 }
 
 .alumni {
     text-align: left;
+    background-color: #F6C915;
 }
 
 .contacts {
     text-align: right;
+    background: #255A87;
 }
 
 .home-page {
     font-size: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    padding-top: 0.25rem;
+    padding-bottom: 1rem;
 }
 
 /*Event area. This is the syling to let people sign up for events*/
