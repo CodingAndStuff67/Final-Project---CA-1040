@@ -154,12 +154,10 @@
 
 .photo-gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-    grid-auto-rows: 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
     margin: 0;
     padding: 0;
-    list-style: none;
 }
 
 .photo-gallery img {
@@ -167,7 +165,6 @@
     aspect-ratio: 4/3;
     object-fit: cover;
     border: 2px solid black;
-    padding: 5px white;
 }
 
 
