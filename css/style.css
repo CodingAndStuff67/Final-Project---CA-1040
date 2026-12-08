@@ -39,7 +39,10 @@
     font-size: 3rem;
     margin-top: 0.1rem;
     margin-bottom: 0.1rem;
+}
 
+.heading h1 {
+    margin-bottom: 0.25rem;
 }
 
 .index-container {
@@ -74,8 +77,8 @@
     font-size: 1.2rem;
     padding-top: 0.25rem;
     padding-bottom: 1rem;
-    padding-left: 0.25rem;
-    padding-right: 0.25rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
 }
 
 /*Event area. This is the syling to let people sign up for events*/
@@ -186,7 +189,7 @@ body {
 }
 
 .home-main {
-    padding: 0px;
+    padding: 20px 0px;
 }
 
 @media (max-width: 900px) {
@@ -212,6 +215,26 @@ body {
 
     .index-container {
         grid-template-columns: repeat(1, 1fr);
+    }
+
+    .info {
+        text-align: left;
+        background-color: #98b3cb
+    }
+
+    .upcomingevents {
+        text-align: right;
+        background-color: #F6C915
+    }
+
+    .alumni {
+        text-align: left;
+        background-color: #98b3cb;
+    }
+
+    .contacts {
+        text-align: right;
+        background: #F6C915;
     }
 }
 
