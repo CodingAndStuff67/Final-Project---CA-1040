@@ -42,30 +42,29 @@
 
 }
 
+.index-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+}
+
 .info {
     text-align: left;
-    font-size: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-
 }
 
 .upcomingevents {
     text-align: right;
-    font-size: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
 }
 
 .alumni {
     text-align: left;
-    font-size: 1.2rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
 }
 
 .contacts {
     text-align: right;
+}
+
+.home-page {
     font-size: 1.2rem;
     margin-top: 1rem;
     margin-bottom: 1rem;
@@ -185,19 +184,17 @@ main {
         margin-right: auto;
     }
 
-    body {
-        padding-top: 6rem;
-    }
-
     .photo-gallery {
-        display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 600) {
+@media (max-width: 600px) {
     .photo-gallery {
-        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .index-container {
         grid-template-columns: repeat(1, 1fr);
     }
 }
