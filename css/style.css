@@ -36,9 +36,9 @@
 
 .heading {
     text-align: center;
-    font-size: 2rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    font-size: 3rem;
+    margin-top: 0.1rem;
+    margin-bottom: 0.1rem;
 
 }
 
@@ -47,11 +47,12 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 2px;
     background-color: black;
+    border: 2px solid black;
 }
 
 .info {
     text-align: left;
-    background-color: #255A87
+    background-color: #98b3cb
 }
 
 .upcomingevents {
@@ -66,13 +67,15 @@
 
 .contacts {
     text-align: right;
-    background: #255A87;
+    background: #98b3cb;
 }
 
 .home-page {
     font-size: 1.2rem;
     padding-top: 0.25rem;
     padding-bottom: 1rem;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
 }
 
 /*Event area. This is the syling to let people sign up for events*/
@@ -176,6 +179,14 @@
 main {
     padding: 20px;
     padding-top: 4rem;
+}
+
+body {
+    margin: 0px;
+}
+
+.home-main {
+    padding: 0px;
 }
 
 @media (max-width: 900px) {
