@@ -1,3 +1,5 @@
+/*This starting CSS covers the header on the top of the screen that shows the navigation bar*/
+
 header {
     position: sticky;
     top: 0;
@@ -34,7 +36,7 @@ header {
     left: 1rem;
 }
 
-/*Area for index's heading and the 4 subareas*/
+/*Area for index's heading and the 4 subareas, plus the homepage*/
 
 .heading {
     text-align: center;
@@ -162,7 +164,7 @@ header {
     object-position: top;
 }
 
-
+/*CSS for the photo gallery on the about us page*/
 
 .photo-gallery {
     display: grid;
@@ -179,7 +181,7 @@ header {
     border: 2px solid black;
 }
 
-
+/*CSS styiling that affects the main body of the page*/
 
 main {
     padding: 20px;
@@ -192,6 +194,8 @@ body {
 .home-main {
     padding: 10px 0px;
 }
+
+/*Style changes for devices with a width less than 900 pixels*/
 
 @media (max-width: 900px) {
     .top-nav {
@@ -215,6 +219,8 @@ body {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+/*Style changes for devices with a width less than 600 pixels*/
 
 @media (max-width: 600px) {
     .top-nav {
@@ -259,6 +265,3 @@ body {
         background: #F6C915;
     }
 }
-
-
-/*TODO Need to add comments and majority of coloring and stylizing*/
