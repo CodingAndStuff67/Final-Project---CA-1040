@@ -30,7 +30,7 @@ index.html : The homepage
 Subareas/ : Folder containing the other 4 HTML files
 css/ : Contains the site styling
 js/ : Contains the event signup code
-images/ : Contains officer and advisor photos, plus the gallery foler
+images/ : Contains officer and advisor photos, plus the gallery folder
 images/gallery/ : Contains image gallery photos
 ```
 

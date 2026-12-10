@@ -1,3 +1,5 @@
+// The signup key stores all the signup information
+
 let signUpKey = {};
 
 // this function loads the signups from local storage
@@ -57,7 +59,7 @@ function signUp(eventId, name, email) {
         return "Sorry, this event is full.";
     }
 
-    // if they have already signed up with this name or email, prevent signup
+    // if they have already signed up with this email, prevent signup
 
     if (list.some(entry => entry.email === email)) {
         return "You have already signed up for this event.";
@@ -92,7 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 form.elements.namedItem("email").value
             );
 
-            let messageBox = form.closest(".event-card").querySelector(".signup-message");
+            let messageBox = form.closest(".card").querySelector(".signup-message");
             messageBox.textContent = message;
         });
     });
