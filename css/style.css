@@ -197,6 +197,57 @@ body {
     padding: 10px 0px;
 }
 
+/*Accessability features CSS*/
+
+.top-nav a[aria-current="page"] {
+    border-color: #F6C915;
+    background-color: #255A87;
+    color: #F6C915;
+}
+
+.top-nav a:hover {
+    border-color: #F6C915;
+    background-color: #255A87;
+    color: #F6C915;
+}
+
+.top-nav a:focus-visible {
+    border-color: #F6C915;
+    background-color: #255A87;
+    color: #F6C915;
+}
+
+.top-nav a:hover[aria-current="page"] {
+    border-color: white;
+    background-color: lightyellow;
+    color: #98b3cb;
+}
+
+.top-nav a:focus-visible[aria-current="page"] {
+    border-color: black;
+    background-color: lightyellow;
+    color: darkblue;
+}
+
+.skip {
+    position: absolute;
+    top: -100px;
+}
+
+.skip:focus {
+    top: 0;
+    z-index: 1001;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: #F6C915;
+    color: #255A87;
+    font: inherit;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid black;
+}
+
 /*Style changes for devices with a width less than 900 pixels*/
 
 @media (max-width: 900px) {
