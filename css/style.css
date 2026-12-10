@@ -85,6 +85,10 @@ header {
     padding-right: 0.5rem;
 }
 
+.home-page a {
+    color: #255A87;
+}
+
 /*Event area. This is the syling to let people sign up for events*/
 
 .event-list {
@@ -94,18 +98,6 @@ header {
     margin: 0;
     padding: 0;
     list-style: none;
-}
-
-.event-card {
-    padding: 1.25rem;
-    border: 2px solid #255A87;
-    border-radius: 0.75rem;
-    background-color: #f5f8fb;
-}
-
-.event-card h2 {
-    margin-top: 0;
-    color: #255A87;
 }
 
 .event-signup {
@@ -128,6 +120,20 @@ header {
     cursor: pointer;
 }
 
+/*the card classes are shared with the event signup*/
+
+.card {
+    padding: 1.25rem;
+    border: 2px solid #255A87;
+    border-radius: 0.75rem;
+    background-color: #f5f8fb;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #255A87;
+}
+
 /*Contact area. This uses a lot of similar styling to the cards for the event signup*/
 
 .Contact-Boxes {
@@ -143,10 +149,6 @@ header {
 .Contact-Box {
     height: 100%;
     box-sizing: border-box;
-    padding: 1.25rem;
-    border: 2px solid #255A87;
-    border-radius: 0.75rem;
-    background-color: #f5f8fb;
 }
 
 .Contact-Box h3 {
