@@ -92,8 +92,9 @@ header {
 /*Alumni button*/
 
 .contact-button {
+    display: inline-block;
+    margin: 0.5rem;
     padding: 0.6rem 1rem;
-    border: 0;
     border-radius: 0.25rem;
     background-color: #255A87;
     color: #F6C915;
@@ -224,12 +225,16 @@ body {
     border-color: #F6C915;
     background-color: #255A87;
     color: #F6C915;
+    outline: 3px solid white;
+    outline-offset: 2px;
 }
 
 .top-nav a:focus-visible {
     border-color: #F6C915;
     background-color: #255A87;
     color: #F6C915;
+    outline: 3px solid white;
+    outline-offset: 2px;
 }
 
 .top-nav a:hover[aria-current="page"] {
@@ -242,8 +247,6 @@ body {
     border-color: black;
     background-color: lightyellow;
     color: #255A87;
-    outline: 3px solid white;
-    outline-offset: 2px;
 }
 
 .skip {
@@ -255,7 +258,6 @@ body {
     top: 0;
     z-index: 1001;
     padding: 0.6rem 1rem;
-    border: 0;
     border-radius: 0.25rem;
     background-color: #F6C915;
     color: #255A87;
