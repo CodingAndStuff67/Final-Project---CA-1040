@@ -89,6 +89,20 @@ header {
     color: #255A87;
 }
 
+/*Alumni button*/
+
+.contact-button {
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: #255A87;
+    color: #F6C915;
+    font: inherit;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid black;
+}
+
 /*Event area. This is the syling to let people sign up for events*/
 
 .event-list {
@@ -187,6 +201,7 @@ header {
 
 main {
     padding: 20px;
+    scroll-margin-top: 5rem
 }
 
 body {
@@ -220,13 +235,15 @@ body {
 .top-nav a:hover[aria-current="page"] {
     border-color: white;
     background-color: lightyellow;
-    color: #98b3cb;
+    color: #255A87;
 }
 
 .top-nav a:focus-visible[aria-current="page"] {
     border-color: black;
     background-color: lightyellow;
-    color: darkblue;
+    color: #255A87;
+    outline: 3px solid white;
+    outline-offset: 2px;
 }
 
 .skip {
@@ -246,6 +263,18 @@ body {
     text-decoration: none;
     font-weight: bold;
     border: 2px solid black;
+}
+
+.contact-button:hover {
+    border-color: #255A87;
+    background-color: #F6C915;
+    color: #255A87;
+}
+
+.contact-button:focus {
+    border-color: #255A87;
+    background-color: #F6C915;
+    color: #255A87;
 }
 
 /*Style changes for devices with a width less than 900 pixels*/
